@@ -1,0 +1,11 @@
+langchain
+tavily-python
+python-dotenv
+fastapi
+uvicorn
+chromadb
+langchain_google_genai
+sentence_transformers
+pydantic
+pathlib
+re

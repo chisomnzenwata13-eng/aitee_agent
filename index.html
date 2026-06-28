@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chisom's flash model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT: CHAT -->
+    <div class="chat-panel">
+
+        <div class="header">
+            <h2>Chisom's Agent</h2>
+            <input id="sessionId" placeholder="Session ID" value="default"/>
+        </div>
+
+        <div id="chatBox" class="chat-box"></div>
+
+        <div class="input-area">
+            <input id="userInput" placeholder="Ask something..." />
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+    <!-- RIGHT: RAG CONTEXT PANEL -->
+    <div class="context-panel">
+        <h3>📚 RAG Context Viewer</h3>
+        <div id="contextBox">
+            <p>No context yet</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
