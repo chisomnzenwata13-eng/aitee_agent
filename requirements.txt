@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-google-genai
+chromadb
+sentence-transformers
+tavily-python
+pydantic
+google-generativeai
